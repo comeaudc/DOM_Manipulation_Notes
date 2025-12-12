@@ -1,0 +1,14 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: rgba(0, 128, 0, 0.411);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+* {
+    box-sizing: inherit;
+}
