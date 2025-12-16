@@ -43,5 +43,10 @@
 -   `node.innerHTML` - allows us to change a nodes inner HTML
 -   `node.textContent` - allows us to change a nodes text content
 
+## Creating Repreatable elements
+-   `.createDocumentFragment()` - creates a document fragment in JS that can be added to the DOM
+    -   document fragment - is an empty tag that has no parent (does not exist on the DOM)
+-   `<template></template>` - allows us to create a element structure in html that does NOT appear on the DOM
+    -   Can be grabbed in JS and cloned with `.cloneNode(true)` to create and populate copies to put on the DOM
 ## Vocab:
 - HTML Collection - array like object, that provides a 'live' list of elements

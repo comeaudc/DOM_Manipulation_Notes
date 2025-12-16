@@ -7,6 +7,7 @@ let button = document.querySelector("button");
 // button.setAttribute('disabled', true)
 
 button.addEventListener("click", createTodo);
+
 // button.classList.add("active");
 
 function createTodo() {
