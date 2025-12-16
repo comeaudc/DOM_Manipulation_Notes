@@ -12,3 +12,9 @@ html, body {
 * {
     box-sizing: inherit;
 }
+
+.active {
+    background-color: red;
+    color:  white;
+    font-size: 3rem;
+}

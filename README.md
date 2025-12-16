@@ -23,6 +23,22 @@
 -   `container.removeChild()` - remove child node
 -   `container.replaceChild()` - replace child node
 
+## Changing Styles with JavaScript
+-   use `style` property with `=` to set nodes css stylings
+
+## Modifying Classes with JS
+-   ALL start with the `.classlist` property
+-   `node.classlist.add(classname)` - adds a new class to an element node
+-   `node.classlist.remove(classname)` - removes a new class from an element node
+-   `node.classlist.toggle(classname)` - toggle a class on an element node
+-   `node.classlist.replace(oldClass, newClass)` - replcaes a class on an element node
+-    `node.classlist.contains(classname)` - returns bool if class is on element.
+
+## Changing Attributes with JS
+-   `.getAttribute` - gets a value of an attribute
+-   `.setAttribute` - sets a new attribute
+-   `hasAttribute` - checks to see if element has certain attribute, returns bool
+
 ## Node properties:
 -   `node.innerHTML` - allows us to change a nodes inner HTML
 -   `node.textContent` - allows us to change a nodes text content
